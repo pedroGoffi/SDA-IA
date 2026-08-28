@@ -1,0 +1,8 @@
+{
+  "clangd.path": "/usr/lib/llvm-19/bin/clangd",
+  "clangd.arguments": [
+      "--background-index",
+      "--clang-tidy",
+      "--completion-style=detailed"
+  ]
+}
